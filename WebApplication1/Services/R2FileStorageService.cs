@@ -43,6 +43,7 @@ namespace WebApplication1.Services
                     InputStream = fileStream,
                     ContentType = "audio/mpeg",
                     CannedACL = S3CannedACL.PublicRead,
+                    // https://github.com/aws/aws-sdk-kotlin/issues/949
                     DisablePayloadSigning = true
                 };
 
